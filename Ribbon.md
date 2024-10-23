@@ -7,7 +7,6 @@ The Ribbon consists of two main parts:
 
 In addition, the `Ribbon` control supports both **horizontal** and **vertical** orientations. This allows you to choose the layout that best fits your application's design. By default, the `Ribbon` is horizontally oriented, but you can switch to vertical by setting the `Orientation` property.
 
----
 
 #### Horizontal Ribbon (default):
 
@@ -41,7 +40,7 @@ In addition, the `Ribbon` control supports both **horizontal** and **vertical** 
     </ribbon:Ribbon>
 </DockPanel>
 ```
----
+
 #### Vertical Ribbon:
 
 ```xaml
