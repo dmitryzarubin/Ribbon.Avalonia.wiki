@@ -4,7 +4,9 @@ The `Ribbon` component for Avalonia is a UI control designed to provide users wi
 
 ### Active Development
 
-This version of the `AvaloniaRibbon` is actively under development, and its public API is subject to change. Developers using this component should be aware that future updates may introduce breaking changes or improvements as the library evolves.
+This version of the `Ribbon.Avalonia` is actively under development, and its public API is subject to change. Developers using this component should be aware that future updates may introduce breaking changes or improvements as the library evolves.
+
+The project is based on an earlier version created by **Splitwirez**, whose work can be found in the [AvaloniaRibbon repository](https://github.com/Splitwirez/AvaloniaRibbon). Splitwirez's version was initially built upon the work of **Alban Mazerolles**, whose repository can be found [here](https://github.com/AlbanMazerolles/AvaloniaRibbon).
 
 ### Key Features:
 - **Tabs**: Each tab groups related functionalities, providing easy access to different sections of an application.
@@ -15,7 +17,6 @@ This version of the `AvaloniaRibbon` is actively under development, and its publ
 - **Theme Support**: The Ribbon supports both **light** and **dark** themes, allowing the application to seamlessly adapt to different user preferences and environments.
 - **Style Options**: The Ribbon can be styled using two predefined styles: **Default** and **Fluent**, giving developers flexibility to choose between a classic or more modern look.
 
-The project is based on an earlier version created by **Splitwirez**, whose work can be found in the [AvaloniaRibbon repository](https://github.com/Splitwirez/AvaloniaRibbon). Splitwirez's version was initially built upon the work of **Alban Mazerolles**, whose repository can be found [here](https://github.com/AlbanMazerolles/AvaloniaRibbon).
 
 ### License
 
@@ -25,11 +26,11 @@ The AvaloniaRibbon library is licensed under the **MIT** License, allowing devel
 
 ## Installation
 
-To use the `AvaloniaRibbon` in your Avalonia application, follow these steps:
+To use the `Ribbon.Avalonia` in your Avalonia application, follow these steps:
 
-1. Install the `MyRibbonAvalonia` package via NuGet:
+1. Install the `Ribbon.Avalonia` package via NuGet:
 
-[![Nuget](https://img.shields.io/nuget/v/AvaloniaUIRibbon.svg?style=flat-square)](https://www.nuget.org/packages/AvaloniaUIRibbon)
+[![Nuget](https://img.shields.io/nuget/v/Ribbon.Avalonia.svg?style=flat-square)](https://www.nuget.org/packages/Ribbon.Avalonia)
 ```bash
 dotnet add package MyRibbonAvalonia
 ```
@@ -37,17 +38,17 @@ dotnet add package MyRibbonAvalonia
 
 For Fluent Theme:
 ```xaml
-<StyleInclude Source="avares://AvaloniaUI.Ribbon/Styles/Fluent/AvaloniaRibbon.xaml" />
+<StyleInclude Source="avares://Ribbon.Avalonia/Styles/Fluent/Ribbon.Avalonia.xaml" />
 ```
 
 For Default Theme:
 ```xaml
-<StyleInclude Source="avares://AvaloniaUI.Ribbon/Styles/Default/AvaloniaRibbon.xaml" />
+<StyleInclude Source="avares://Ribbon.Avalonia/Styles/Default/Ribbon.Avalonia.xaml" />
 ```
 
 3. Include localized text resources (this applies to both themes):
 ```xaml
-<ResourceInclude Source="avares://AvaloniaUI.Ribbon/Locale/en-ca.xaml" />
+<ResourceInclude Source="avares://Ribbon.Avalonia/Locale/en-ca.xaml" />
 ```
 
 After completing these steps, the Ribbon control will be integrated into your application, and you'll be able to use it with the selected theme and localization support.
