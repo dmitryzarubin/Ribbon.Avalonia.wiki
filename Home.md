@@ -55,6 +55,6 @@ After completing these steps, the Ribbon control will be integrated into your ap
 
 
 
-![Fluent-Light theme preview](/Images/Light.png)
+![Fluent-Light theme preview](https://raw.githubusercontent.com/wiki/dmitryzarubin/Ribbon.Avalonia/Images/Light.png)
 
-![Fluent-Dark theme preview](/Images/Dark.png)
+![Fluent-Dark theme preview](https://raw.githubusercontent.com/wiki/dmitryzarubin/Ribbon.Avalonia/Images/Dark.png)
